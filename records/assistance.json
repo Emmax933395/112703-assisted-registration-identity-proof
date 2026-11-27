@@ -1,0 +1,20 @@
+[
+  {
+    "id": "as-1",
+    "person": "resident-w",
+    "helper": "vol-a",
+    "can_submit": [
+      "contact-A",
+      "contact-B"
+    ],
+    "can_confirm": [
+      "contact-A"
+    ],
+    "until": 50
+  },
+  {
+    "id": "withdraw-1",
+    "for": "as-1",
+    "effective": 43
+  }
+]

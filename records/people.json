@@ -1,0 +1,25 @@
+[
+  {
+    "id": "id-w",
+    "person": "resident-w",
+    "proof": "front_desk",
+    "identity_match": true,
+    "scope": [
+      "identity"
+    ]
+  },
+  {
+    "id": "item-w",
+    "person": "resident-w",
+    "scope": [
+      "contact-A"
+    ],
+    "item_confirmed": true
+  },
+  {
+    "id": "id-z",
+    "person": "resident-z",
+    "proof": "front_desk",
+    "identity_match": true
+  }
+]

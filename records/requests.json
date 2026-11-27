@@ -1,0 +1,33 @@
+[
+  {
+    "id": "desk-w",
+    "desk": "D4",
+    "session": "visit-w",
+    "person": "resident-w",
+    "at": 37
+  },
+  {
+    "id": "change-a",
+    "subject": "resident-w",
+    "item": "contact-A",
+    "confirmed_by": "resident-w",
+    "session": "visit-w",
+    "at": 40
+  },
+  {
+    "id": "change-b",
+    "subject": "resident-w",
+    "item": "contact-B",
+    "submitted_by": "vol-a",
+    "session": "visit-w",
+    "at": 42
+  },
+  {
+    "id": "swap-desk",
+    "desk": "D4",
+    "from": "resident-w",
+    "to": "resident-z",
+    "session": "visit-z",
+    "at": 45
+  }
+]
